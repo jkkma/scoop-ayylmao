@@ -1,12 +1,12 @@
 {
-    "version": "1.4.2",
+    "version": "1.4.3",
     "description": "Desktop media encoding, muxing, and analysis.",
     "homepage": "https://github.com/jkkma/jesses",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jkkma/jesses/releases/download/v1.4.2/jesses_1.4.2_x86_64-pc-windows-msvc_release_portable.zip",
-            "hash": "987aa22a3d0fe5e10698b24ed4d158e7c4eebb5113d12b9d105f9ed404ca1d07"
+            "url": "https://github.com/jkkma/jesses/releases/download/v1.4.3/jesses_1.4.3_x86_64-pc-windows-msvc_release_portable.zip",
+            "hash": "7b92a068dac14926874961cc305d80ec3fc25594f2b45ac8d074ed18de3c8ab5"
         }
     },
     "bin": "jesses.exe",
