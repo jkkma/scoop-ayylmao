@@ -1,5 +1,5 @@
 {
-    "version": "0.17.3",
+    "version": "1.0.0",
     "description": "Internet radio player and alarm clock - wakes you to a station or to a random track from a folder, with a Frutiger Aero face and a retro 3D orb",
     "homepage": "https://github.com/jkkma/aerowave",
     "license": {
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jkkma/aerowave/releases/download/v0.17.3/Aerowave-0.17.3-win-x64.zip",
-            "hash": "b5ac730fcf08232e8683b11e3b212f51aa3c596a1e255898f69d0c9beb05973c"
+            "url": "https://github.com/jkkma/aerowave/releases/download/v1.0.0/Aerowave-1.0.0-win-x64.zip",
+            "hash": "97ed0fce6d1f8f9b841e0c5ae941c708efb3ed106f81596b50d7299280b419b8"
         }
     },
     "extract_dir": "Aerowave",
